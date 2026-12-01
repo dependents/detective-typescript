@@ -38,14 +38,17 @@
     "typescript": "^5.4.4 || ^6.0.2"
   },
   "dependencies": {
-    "@typescript-eslint/typescript-estree": "^8.66.0",
+    "@typescript-eslint/typescript-estree": "^8.74.0",
     "ast-module-types": "^7.0.0",
     "node-source-walk": "^8.0.0"
   },
   "devDependencies": {
-    "@vitest/coverage-v8": "^4.1.10",
+    "@vitest/coverage-v8": "^4.1.12",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.10",
+    "vitest": "^4.1.12",
     "xo": "^2.0.2"
+  },
+  "allowScripts": {
+    "unrs-resolver@1.11.1": true
   }
 }
